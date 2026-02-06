@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity 2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px 20px;
+            max-width: 500px;
+        }
+
+        .grid-container label {
+            display: flex;
+            align-items: center;
+        }
+
+        button {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Activity 2</h2>
+
+    <form action="#" method="post">
+        <!-- Name -->
+        <div class="form-group">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" value="Paildan Claire">
+        </div>
+
+        <!-- Grade Level -->
+        <div class="form-group">
+            <label for="grade">Grade Level:</label><br>
+            <input type="text" id="grade" name="grade" value="10">
+        </div>
+
+        <!-- Section -->
+        <div class="form-group">
+            <label for="section">Section:</label><br>
+            <input type="text" id="section" name="section" value="Our Lady Of good Counsel">
+        </div>
+
+        <!-- Sex -->
+        <div class="form-group">
+            <label>Sex:</label><br>
+            <input type="radio" id="male" name="sex" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="sex" value="Female">
+            <label for="female">Female</label>
+        </div>
+
+        <!-- Strengths -->
+        <div class="section-title">Strengths</div>
+        <div class="grid-container">
+            <label><input type="checkbox" name="strengths" value="Friendly"> Friendly</label>
+            <label><input type="checkbox" name="strengths" value="Helpful"> Helpful</label>
+            <label><input type="checkbox" name="strengths" value="Honest"> Honest</label>
+            <label><input type="checkbox" name="strengths" value="Hardworking"> Hardworking</label>
+            <label><input type="checkbox" name="strengths" value="Respectful"> Respectful</label>
+            <label><input type="checkbox" name="strengths" value="Responsible"> Responsible</label>
+            <label><input type="checkbox" name="strengths" value="Confident"> Confident</label>
+            <label><input type="checkbox" name="strengths" value="Cheerful"> Cheerful</label>
+            <label><input type="checkbox" name="strengths" value="Creative"> Creative</label>
+        </div>
+
+        <!-- Weaknesses -->
+        <div class="section-title">Weaknesses</div>
+        <div class="grid-container">
+            <label><input type="checkbox" name="weaknesses" value="Shy"> Shy</label>
+            <label><input type="checkbox" name="weaknesses" value="Easily Distracted"> Easily Distracted</label>
+            <label><input type="checkbox" name="weaknesses" value="Procrastinates"> Procrastinates</label>
+            <label><input type="checkbox" name="weaknesses" value="Disorganized"> Disorganized</label>
+            <label><input type="checkbox" name="weaknesses" value="Impatient"> Impatient</label>
+            <label><input type="checkbox" name="weaknesses" value="Insecure"> Insecure</label>
+            <label><input type="checkbox" name="weaknesses" value="Stubborn"> Stubborn</label>
+            <label><input type="checkbox" name="weaknesses" value="Sensitive"> Sensitive</label>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+    </form>
+    <p><a href="Paildan.html">Back to Home</a></p>
+
+</body>
+</html>
